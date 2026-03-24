@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selector Mastery</title>
+    <style>
+        /* --- i. SIMPLE SELECTORS --- */
+        * { font-family: sans-serif; }          /* Universal Selector */
+        h1 { color: darkblue; }                 /* Element Selector */
+        #main-title { text-decoration: underline; } /* ID Selector */
+        .highlight { background: yellow; }      /* Class Selector */
+        h2, p { border-left: 5px solid red; }   /* Group Selector */
+
+        /* --- ii. COMBINATORS --- */
+        div p { color: gray; }                  /* Descendant Selector (any p inside div) */
+        div > p { font-weight: bold; }          /* Child Selector (direct p only) */
+        h3 + p { font-style: italic; }          /* Adjacent Sibling (p immediately after h3) */
+        h3 ~ p { color: orange; }               /* General Sibling (all p after h3) */
+    </style>
+</head>
+<body>
+    <h1 id="main-title">CSS Selectors Demo</h1>
+    
+    <div>
+        <p>This is a direct child and descendant of the div.</p>
+        <section>
+            <p>This is only a descendant (inside section).</p>
+        </section>
+    </div>
+
+    <h3 class="highlight">Sibling Heading</h3>
+    <p>I am the adjacent sibling (italic).</p>
+    <p>I am a general sibling (orange).</p>
+</body>
+</html>

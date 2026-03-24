@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fibonacci Generator</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; padding: 40px; }
+        .box { border: 2px solid #007bff; padding: 20px; display: inline-block; border-radius: 10px; }
+        input { padding: 8px; width: 60px; }
+        button { padding: 8px 15px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        #output { margin-top: 20px; font-size: 1.3em; color: #0056b3; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2>Fibonacci Series</h2>
+        <p>Enter a limit to generate the series:</p>
+        <input type="number" id="limitInput" value="50">
+        <button onclick="displayFibonacci()">Generate</button>
+        <div id="output"></div>
+    </div>
+
+    <script>
+        // ii. Function to generate Fibonacci series up to a limit
+        function getFibonacci(limit) {
+            let series = [0, 1];
+            let nextVal = 0;
+
+            // Loop continues as long as the next number is within the limit
+            while (true) {
+                nextVal = series[series.length - 1] + series[series.length - 2];
+                
+                if (nextVal > limit) break; // Stop if we exceed the limit
+                
+                series.push(nextVal);
+            }
+
+            // If the user enters 0, just return [0]
+            return limit === 0 ? [0] : series;
+        }
+
+        function displayFibonacci() {
+            let limit = parseInt(document.getElementById("limitInput").value);
+            let resultArea = document.getElementById("output");
+
+            if (isNaN(limit) || limit < 0) {
+                resultArea.innerHTML = "Please enter a positive number.";
+                return;
+            }
+
+            let result = getFibonacci(limit);
+            // .join(", ") converts the array into a nice string separated by commas
+            resultArea.innerHTML = result.join(", ");
+        }
+    </script>
+
+</body>
+</html>

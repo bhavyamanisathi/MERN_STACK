@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Registration Form</title>
+</head>
+<body>
+
+    <h1>Create an Account</h1>
+    <p>Please fill out this form to register with us.</p>
+
+    <form>
+        <p>
+            <label for="fname">Full Name:</label><br>
+            <input type="text" id="fname" name="fname" placeholder="Enter your name" required>
+        </p>
+
+        <p>
+            <label for="pass">Password:</label><br>
+            <input type="password" id="pass" name="pass" placeholder="Choose a password" required>
+        </p>
+
+        <p>
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" min="1" max="120">
+        </p>
+
+        <p>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob">
+        </p>
+
+        <button type="submit">Register Now</button>
+        <button type="reset">Reset Form</button>
+    </form>
+
+</body>
+</html>

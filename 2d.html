@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Box Model Explained</title>
+    <style>
+        .box-container {
+            /* 1. Content: The actual text/image size */
+            width: 300px;
+            background-color: #a2d2ff; /* Blue area */
+
+            /* 2. Padding: Space BETWEEN content and border */
+            padding: 40px; 
+            
+            /* 3. Border: The line wrapping the padding and content */
+            border: 10px solid #5b5b5b; /* Thick grey line */
+
+            /* 4. Margin: Space OUTSIDE the border (pushes other elements away) */
+            margin: 50px;
+
+            font-family: sans-serif;
+            text-align: center;
+        }
+
+        .label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Visualizing the Box Model</h1>
+
+    <div class="box-container">
+        <span class="label">CONTENT AREA</span>
+        I am the content. My padding keeps the border from squeezing me, and my margin keeps me away from the edges of the screen!
+    </div>
+
+    <p style="margin-left: 50px;">(This text is outside the margin of the box above.)</p>
+
+</body>
+</html>

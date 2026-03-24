@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Internal and External JS</title>
+
+    <script>
+        // This function lives directly inside the HTML document
+        function internalFunction() {
+            document.getElementById("message").innerHTML = "You clicked the Internal JS button!";
+            document.getElementById("message").style.color = "blue";
+        }
+    </script>
+
+    <script src="script.js"></script>
+
+</head>
+<body>
+
+    <h1>JavaScript Embedding Demo</h1>
+    <p id="message">Click the buttons below to trigger JavaScript.</p>
+
+    <button onclick="internalFunction()">Run Internal JS</button>
+
+    <button onclick="externalFunction()">Run External JS</button>
+
+</body>
+</html>

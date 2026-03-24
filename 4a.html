@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Pre-defined Objects</title>
+</head>
+<body>
+
+    <h1>JavaScript Object Demonstration</h1>
+    <div id="display-area"></div>
+
+    <script>
+        // 1. STRING Object
+        let text = "Hello JavaScript!";
+        let stringInfo = `
+            <b>String Object:</b><br>
+            Original: ${text}<br>
+            Length: ${text.length} (Property)<br>
+            Uppercase: ${text.toUpperCase()} (Method)<br>
+            Slice (0-5): ${text.slice(0, 5)} (Method)<br><br>
+        `;
+
+        // 2. MATH Object
+        let num = 4.7;
+        let mathInfo = `
+            <b>Math Object:</b><br>
+            Number: ${num}<br>
+            Round: ${Math.round(num)} (Method)<br>
+            Square Root of 16: ${Math.sqrt(16)} (Method)<br>
+            Value of PI: ${Math.PI} (Property)<br><br>
+        `;
+
+        // 3. WINDOW Object
+        // Using window methods to get screen info
+        let windowInfo = `
+            <b>Window Object:</b><br>
+            Inner Height: ${window.innerHeight}px (Property)<br>
+            Inner Width: ${window.innerWidth}px (Property)<br>
+            Current URL: ${window.location.href} (Property)<br><br>
+        `;
+
+        // 4. DOCUMENT Object
+        // Using document methods to inject the results into the HTML
+        const display = document.getElementById('display-area');
+        display.innerHTML = stringInfo + mathInfo + windowInfo;
+
+        // Using a window method to alert the user
+        window.setTimeout(() => {
+            console.log("Document title is: " + document.title);
+        }, 1000);
+    </script>
+
+</body>
+</html>

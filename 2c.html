@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Color Demonstration</title>
+    <style>
+        /* 1. Color Names (Standard English names) */
+        .color-name {
+            background-color: Tomato;
+            color: white;
+        }
+
+        /* 2. Hexadecimal (Hex) Codes (#RRGGBB) */
+        .color-hex {
+            background-color: #3498db; /* A nice blue */
+            color: white;
+        }
+
+        /* 3. RGB (Red, Green, Blue) - values from 0 to 255 */
+        .color-rgb {
+            background-color: rgb(46, 204, 113); /* A vibrant green */
+            color: white;
+        }
+
+        /* 4. RGBA (Red, Green, Blue, Alpha) - Alpha is transparency (0 to 1) */
+        .color-rgba {
+            background-color: rgba(155, 89, 182, 0.5); /* Transparent Purple */
+            color: black;
+        }
+
+        /* 5. HSL (Hue, Saturation, Lightness) */
+        .color-hsl {
+            background-color: hsl(45, 100%, 50%); /* Golden Yellow */
+            color: black;
+        }
+
+        /* Basic styling for the boxes */
+        div {
+            padding: 20px;
+            margin: 10px 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Ways to Reference Colors in CSS</h1>
+
+    <div class="color-name">Color Name: "Tomato"</div>
+    <div class="color-hex">Hex Code: "#3498db"</div>
+    <div class="color-rgb">RGB: "rgb(46, 204, 113)"</div>
+    <div class="color-rgba">RGBA (Transparent): "rgba(155, 89, 182, 0.5)"</div>
+    <div class="color-hsl">HSL: "hsl(45, 100%, 50%)"</div>
+
+</body>
+</html>

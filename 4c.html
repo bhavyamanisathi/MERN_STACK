@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Loops: 1 to 10</title>
+    <style>
+        .container { display: flex; justify-content: space-around; font-family: sans-serif; }
+        .loop-box { border: 2px solid #333; padding: 20px; border-radius: 10px; width: 25%; }
+        h2 { color: #2c3e50; border-bottom: 2px solid #eee; }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align: center;">Looping from 1 to 10</h1>
+
+    <div class="container">
+        <div class="loop-box">
+            <h2>For Loop</h2>
+            <div id="for-output"></div>
+        </div>
+
+        <div class="loop-box">
+            <h2>While Loop</h2>
+            <div id="while-output"></div>
+        </div>
+
+        <div class="loop-box">
+            <h2>Do-While Loop</h2>
+            <div id="do-while-output"></div>
+        </div>
+    </div>
+
+    <script>
+        // 1. FOR LOOP
+        // Syntax: for (initialization; condition; increment)
+        let forResult = "";
+        for (let i = 1; i <= 10; i++) {
+            forResult += i + "<br>";
+        }
+        document.getElementById("for-output").innerHTML = forResult;
+
+        // 2. WHILE LOOP
+        // Syntax: initialization; while (condition) { code; increment; }
+        let whileResult = "";
+        let j = 1;
+        while (j <= 10) {
+            whileResult += j + "<br>";
+            j++;
+        }
+        document.getElementById("while-output").innerHTML = whileResult;
+
+        // 3. DO-WHILE LOOP
+        // Syntax: initialization; do { code; increment; } while (condition);
+        let doWhileResult = "";
+        let k = 1;
+        do {
+            doWhileResult += k + "<br>";
+            k++;
+        } while (k <= 10);
+        document.getElementById("do-while-output").innerHTML = doWhileResult;
+    </script>
+
+</body>
+</html>

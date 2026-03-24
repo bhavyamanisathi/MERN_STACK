@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Factorial Calculator</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; }
+        input { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+        button { padding: 10px 20px; cursor: pointer; background: #28a745; color: white; border: none; border-radius: 5px; }
+        #result { margin-top: 20px; font-weight: bold; font-size: 1.2em; color: #333; }
+    </style>
+</head>
+<body>
+
+    <h2>Factorial Calculator</h2>
+    <input type="number" id="numInput" placeholder="Enter a number">
+    <button onclick="displayFactorial()">Calculate Factorial</button>
+
+    <p id="result"></p>
+
+    <script>
+        // i. Function to calculate Factorial
+        function findFactorial(n) {
+            if (n < 0) return "Undefined (Negative)";
+            if (n === 0 || n === 1) return 1;
+            
+            let fact = 1;
+            for (let i = 2; i <= n; i++) {
+                fact *= i;
+            }
+            return fact;
+        }
+
+        // Function called by the button to display result
+        function displayFactorial() {
+            let num = document.getElementById("numInput").value;
+            let resultArea = document.getElementById("result");
+
+            if (num === "") {
+                resultArea.innerHTML = "Please enter a valid number.";
+                return;
+            }
+
+            let answer = findFactorial(parseInt(num));
+            resultArea.innerHTML = "Factorial of " + num + " is: " + answer;
+        }
+    </script>
+
+</body>
+</html>

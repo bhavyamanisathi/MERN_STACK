@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <h1>JS Output Methods</h1>
+    <div id="box"></div>
+
+    <script>
+        // 1. innerHTML - Writes into an HTML element (Best for UI)
+        document.getElementById("box").innerHTML = "<b>1. Output via innerHTML</b>";
+
+        // 2. document.write() - Writes directly to the page (Use only for testing)
+        document.write("<p>2. Output via document.write()</p>");
+
+        // 3. window.alert() - Shows a pop-up box
+        window.alert("3. Output via Alert Box");
+
+        // 4. console.log() - Writes to browser dev tools (Best for debugging)
+        console.log("4. Output via Console (Check F12 -> Console)");
+    </script>
+</body>
+</html>

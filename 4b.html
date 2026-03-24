@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Number Comparison</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        #result { font-size: 24px; font-weight: bold; color: #2c3e50; }
+    </style>
+</head>
+<body>
+
+    <h1>Number Comparison Tool</h1>
+    <div id="result"></div>
+
+    <script>
+        // 1. Obtain three integers from the user
+        // We use Number() to convert the string input into a actual number
+        let num1 = Number(prompt("Enter the first integer:"));
+        let num2 = Number(prompt("Enter the second integer:"));
+        let num3 = Number(prompt("Enter the third integer:"));
+
+        let outputText = "";
+
+        // 2. Logic to check if all are equal
+        if (num1 === num2 && num2 === num3) {
+            outputText = "EQUAL NUMBERS";
+        } else {
+            // 3. Logic to find the largest number
+            // Math.max is a built-in shortcut, or you can use if-else
+            let largest = Math.max(num1, num2, num3);
+            outputText = largest + " LARGER NUMBER";
+        }
+
+        // 4. Output to Information Message Dialog (Alert)
+        alert(outputText);
+
+        // 5. Output to HTML text on the page
+        document.getElementById("result").innerHTML = outputText;
+    </script>
+
+</body>
+</html>
